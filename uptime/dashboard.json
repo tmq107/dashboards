@@ -515,10 +515,22 @@
             },
             {
               "options": {
+                "from": 300,
+                "result": {
+                  "color": "green",
+                  "index": 1,
+                  "text": "OK"
+                },
+                "to": 399
+              },
+              "type": "range"
+            },
+            {
+              "options": {
                 "from": 0,
                 "result": {
                   "color": "red",
-                  "index": 1,
+                  "index": 2,
                   "text": "ERROR"
                 },
                 "to": 1000
@@ -530,8 +542,8 @@
                 "match": "null+nan",
                 "result": {
                   "color": "red",
-                  "index": 2,
-                  "text": "0"
+                  "index": 3,
+                  "text": "ERROR"
                 }
               },
               "type": "special"
