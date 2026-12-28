@@ -249,7 +249,7 @@
   "time": { "from": "now-6h", "to": "now" },
   "timepicker": {},
   "timezone": "browser",
-  "title": "PVC Capacity & Usage (local-path)",
+  "title": "PVC Capacity / Usage - local-path",
   "uid": "pvc-capacity-usage",
   "version": 1
 }
